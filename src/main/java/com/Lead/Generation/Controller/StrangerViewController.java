@@ -35,4 +35,9 @@ public class StrangerViewController {
     public String showManageUsersPage() {
         return "manage-users"; // corresponds to manage-users.html
     }
+
+    @GetMapping("/")
+    public String home() {
+        return "redirect:/register";
+    }
 }
